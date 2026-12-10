@@ -4,6 +4,10 @@ Plan, checklist y apuntes para estudiar **Diseño UI y Figma** y terminar con un
 
 > Los apuntes salen del material de la cursada de Diseño UI (Talento Lab, 16 clases). Están reescritos y resumidos, y solo incluyen lo que suma a tu perfil. Si algo no coincide con el material original, manda el material original.
 
+## La consigna final
+
+**Aplicar lo que aprendés en Figma y la teoría de estos apuntes a un ejercicio demostrable en el portfolio:** rediseñar la interfaz de chat de Ele en 3 pantallas, con mini UI kit, revisión de accesibilidad y prototipo clickeable, y publicarlo como una sección nueva del caso Ele. El detalle completo está en el [ejercicio final](/ejercicio.md).
+
 ## Por qué este material
 
 En 50 avisos de diseño y IA que se relevaron en diciembre de 2026, el diseño de UI aparece en 31 y Figma es la herramienta más nombrada (25). Tu base en diseño conversacional ya está; lo que falta es **oficio visual demostrable**. Este repo cubre justo eso.
@@ -17,6 +21,7 @@ En 50 avisos de diseño y IA que se relevaron en diciembre de 2026, el diseño d
 | [Ejercicio final](/ejercicio.md) | La consigna: rediseñar la interfaz de chat de Ele aplicando Figma y la teoría |
 | [Teoría](/teoria/color-y-tipografia/README.md) | 6 temas: color y tipografía, UI kit y sistema de diseño, accesibilidad, patrones y leyes de UX, prototipo y motion, voz y tono |
 | [Glosario](/glosario.md) | Términos de UI de la A a la Z |
+| [Bibliografía](/bibliografia.md) | Libros y guías recomendadas para profundizar |
 | [Cómo usar este repo](/como-usar.md) | Cómo estudiar y qué dejé afuera del apunte original |
 
 ## Avance
