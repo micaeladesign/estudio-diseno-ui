@@ -2,38 +2,77 @@
 
 Tildá las casillas a medida que avanzás. En el sitio se guardan en este navegador; en GitHub se tildan editando el archivo.
 
-## Curso de Figma: Learn Design
+## Curso de Figma: Figma Design for beginners
 
-Curso gratuito y oficial de Figma, en inglés: [figma.com/resources/learn-design](https://www.figma.com/resources/learn-design/getting-started/). Según una reseña de 2022 son unas 12 lecciones y 5 ejercicios prácticos, alrededor de 3 horas y 17 minutos. Abrí el índice del curso y, si la cantidad cambió, ajustá esta lista.
+Curso gratuito y oficial de Figma, en inglés: [Figma Design for beginners](https://help.figma.com/hc/en-us/sections/30880632542743-Figma-Design-for-beginners). Se diseña un sitio de portfolio desde cero. Son 10 secciones, 33 capítulos según Figma (180 minutos de video; en la lista de abajo figuran 32, así que si ves uno más, sumalo). Los minutos son del video: calculá el doble porque vas practicando en tu propio archivo.
 
-### Parte 1 · lunes 21/12
+### Parte 1 · lunes 21/12 (secciones 1 a 3, unos 40 min de video)
 
-- [ ] Lección 1
-- [ ] Lección 2
-- [ ] Lección 3
-- [ ] Lección 4
+**1. Get started**
+- [ ] Create your Figma account (1 min)
+- [ ] Tour the file browser and customize your profile (2 min)
+- [ ] Create your first design file (1 min)
+- [ ] Advocate sidebar: Learn more about portfolios (3 min)
 
-### Parte 2 · martes 22/12
+**2. Explore Figma Design**
+- [ ] Navigate Figma Design files (7 min)
+- [ ] Set your file preferences (2 min)
 
-- [ ] Lección 5
-- [ ] Lección 6
-- [ ] Lección 7
-- [ ] Lección 8
+**3. Layers and frames**
+- [ ] Create your avatar using shapes and fills (7 min)
+- [ ] Build your bio using text layers (9 min)
+- [ ] Add your layers to a frame (3 min)
+- [ ] Advocate sidebar: Portfolio personalization (4 min)
 
-### Parte 3 · miércoles 23/12
+### Parte 2 · martes 22/12 (secciones 4 y 5, unos 63 min de video)
 
-- [ ] Lección 9
-- [ ] Lección 10
-- [ ] Lección 11
-- [ ] Lección 12
+**4. Frame presets and constraints**
+- [ ] Create a frame using frame presets (5 min)
+- [ ] Create the section heading, paragraph text, and quote block (4 min)
+- [ ] Create the image and the hero (4 min)
+- [ ] Constraints fundamentals (2 min)
+- [ ] Clean up your layers (4 min)
+- [ ] Advocate sidebar: The differences between sections, groups, and frames (4 min)
 
-### Ejercicios prácticos del curso
+**5. Auto layout and components**
+- [ ] Auto layout fundamentals (5 min)
+- [ ] Create the button (5 min)
+- [ ] Components fundamentals (4 min)
+- [ ] Create the card and container system (18 min)
+- [ ] Advocate sidebar: Auto layout tips and tricks (8 min)
 
-- [ ] Ejercicio 1
-- [ ] Ejercicio 2
-- [ ] Ejercicio 3
-- [ ] Ejercicio 4
-- [ ] Ejercicio 5
+### Parte 3 · miércoles 23/12 (secciones 6 a 10, unos 76 min de video)
+
+**6. More auto layout and components**
+- [ ] Create the navigation bar and footer (14 min)
+
+**7. Vector editing**
+- [ ] Combine shapes using boolean operations (11 min)
+- [ ] Use vector edit mode to modify shapes (2 min)
+- [ ] Turn an ellipse into an arc (5 min)
+- [ ] Create the skills list (5 min)
+
+**8. Instances**
+- [ ] Assemble your portfolio pages (12 min)
+
+**9. Prototyping**
+- [ ] Prototyping fundamentals (5 min)
+- [ ] Add prototype connections (7 min)
+- [ ] Set page scrolling behavior and customize animations (12 min)
+
+**10. What's next?**
+- [ ] Course wrap up (1 min)
+- [ ] Advocate sidebar: What's next? (2 min)
+
+### Qué es lo más importante para tu ejercicio
+
+Auto layout y componentes (secciones 5 y 6) y prototipado (sección 9). Si te falta tiempo, no te saltees esas. Vector editing (sección 7) es lo menos urgente para el chat de Ele.
+
+### Opcional · curso Figma 101 de Designlab
+
+Gratis, 7 días, por mail, sin certificado: [designlab.com/figma-101-course](https://designlab.com/figma-101-course). Solo si te sobra tiempo después del curso oficial.
+
+- [ ] Hice (o descarté) el curso de Designlab
 
 ## Lectura de la teoría
 

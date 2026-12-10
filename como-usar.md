@@ -17,7 +17,7 @@ Las casillas se pueden tildar directamente en la versión web y el avance queda 
 El apunte tiene 16 clases y más de 300 páginas. Esta versión se queda con lo que te suma para un perfil que ya domina UX y diseño conversacional:
 
 - **Intro a UI/UX, Design Thinking y pruebas de usabilidad:** ya lo hacés en tu trabajo.
-- **Wireframes, grillas y primeros pasos en Figma:** los cubre el curso Learn Design.
+- **Wireframes, grillas y primeros pasos en Figma:** los cubre el curso Figma Design for beginners.
 - **Reporte UX avanzado, logo y mockups:** no aportan al objetivo de las próximas semanas.
 
 Si más adelante querés profundizar, el apunte completo sigue en la carpeta del proyecto.

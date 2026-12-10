@@ -1,6 +1,6 @@
 # Plan: cuándo hacer qué
 
-El orden es **hacer primero, leer después, aplicar al final**. Primero te ensuciás las manos con Figma (curso Learn Design), después leés la teoría justo antes de usarla y cerrás con el ejercicio del portfolio. Así cada lectura la aplicás el mismo día.
+El orden es **hacer primero, leer después, aplicar al final**. Primero te ensuciás las manos con Figma (curso oficial Figma Design for beginners), después leés la teoría justo antes de usarla y cerrás con el ejercicio del portfolio. Así cada lectura la aplicás el mismo día.
 
 ```mermaid
 gantt
@@ -8,9 +8,9 @@ gantt
   dateFormat YYYY-MM-DD
   axisFormat %d/%m
   section Curso de Figma
-  Learn Design, parte 1       :a1, 2026-12-21, 1d
-  Learn Design, parte 2       :a2, 2026-12-22, 1d
-  Learn Design, parte 3 y ejercicios :a3, 2026-12-23, 1d
+  Figma, parte 1 (secc. 1 a 3)       :a1, 2026-12-21, 1d
+  Figma, parte 2 (secc. 4 y 5)       :a2, 2026-12-22, 1d
+  Figma, parte 3 (secc. 6 a 10) :a3, 2026-12-23, 1d
   section Lectura
   Color, tipografía y accesibilidad  :b1, 2026-12-28, 1d
   UI kit, patrones y leyes de UX     :b2, 2026-12-29, 1d
@@ -26,9 +26,9 @@ Son bloques de 1 hora (1 h 30 el 30/12), dentro de la columna "Creativa" del roa
 
 | Día | Qué hacer | Material |
 |---|---|---|
-| Lun 21/12 | Curso de Figma, parte 1 de 3 | [Learn Design](https://www.figma.com/resources/learn-design/getting-started/) |
-| Mar 22/12 | Curso de Figma, parte 2 de 3 | Learn Design |
-| Mié 23/12 | Curso de Figma, parte 3 de 3 y ejercicios prácticos | Learn Design |
+| Lun 21/12 | Curso de Figma, parte 1 de 3: secciones 1 a 3 (unos 40 min de video) | [Figma Design for beginners](https://help.figma.com/hc/en-us/sections/30880632542743-Figma-Design-for-beginners) |
+| Mar 22/12 | Curso de Figma, parte 2 de 3: secciones 4 y 5, auto layout y componentes (unos 63 min de video) | Figma Design for beginners |
+| Mié 23/12 | Curso de Figma, parte 3 de 3: secciones 6 a 10, incluye prototipado (unos 76 min de video) | Figma Design for beginners |
 | Jue 24 a dom 27/12 | Libre: fiestas y descanso | |
 | Lun 28/12 | Leer color, tipografía y accesibilidad | [Tema 1](/teoria/color-y-tipografia/README.md) y [tema 3](/teoria/accesibilidad/README.md) |
 | Mar 29/12 | Leer UI kit, patrones y leyes de UX. Empezar el wireframe de 3 pantallas de Ele | [Tema 2](/teoria/ui-kit-y-sistema-de-diseno/README.md) y [tema 4](/teoria/patrones-y-leyes-de-ux/README.md) |
@@ -40,7 +40,7 @@ Son bloques de 1 hora (1 h 30 el 30/12), dentro de la columna "Creativa" del roa
 
 ## Por qué en este orden
 
-1. **Learn Design primero.** Es práctico y te da el manejo básico de Figma. Sin eso, la teoría de color o de componentes queda en el aire.
+1. **El curso de Figma primero.** Es práctico y te da el manejo básico de Figma. Sin eso, la teoría de color o de componentes queda en el aire.
 2. **Color, tipografía y accesibilidad antes de diseñar.** Son las decisiones que se toman al principio del ejercicio (paleta, escala de texto, contraste).
 3. **UI kit y patrones el día que armás el wireframe.** Los usás ese mismo día para ordenar componentes y elegir patrones.
 4. **Prototipo y motion al final y opcional.** Con el prototipo básico de Figma alcanza para el portfolio.
@@ -56,6 +56,6 @@ Son bloques de 1 hora (1 h 30 el 30/12), dentro de la columna "Creativa" del roa
 | 4 Patrones de diseño, 5 Pautas de diseño | **Leer.** Tema 4 |
 | 6 Prototipo funcional, 13 UX Motion | Leer rápido. Tema 5 |
 | 9 Voz y tono | Lectura rápida. Tema 6 |
-| 1 Intro a UI, 2 Prototipado, 3 Figma y grillas | Saltear: ya lo sabés o lo cubre Learn Design |
+| 1 Intro a UI, 2 Prototipado, 3 Figma y grillas | Saltear: ya lo sabés o lo cubre el curso de Figma |
 | 7 Pruebas de usabilidad, 15 Reporte UX avanzado | Saltear: es UX, lo hacés en BeBot |
 | 10 Logo + herramientas de IA, 14 Mockup app | Saltear por ahora |

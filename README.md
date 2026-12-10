@@ -34,7 +34,7 @@ En 50 avisos de diseño y IA que se relevaron en diciembre de 2026, el diseño d
 | 4 · Patrones y leyes de UX | ⬜ | ⬜ |
 | 5 · Prototipo y motion | ⬜ | ⬜ |
 | 6 · Voz y tono | ⬜ | — |
-| Curso Learn Design de Figma | ⬜ | — |
+| Curso Figma Design for beginners | ⬜ | — |
 | Ejercicio final en el portfolio | ⬜ | — |
 
 Cuando termines algo, cambiá ⬜ por ✅ en esta tabla (el lápiz ✏️ de GitHub alcanza). Las casillas del [checklist](/checklist.md) se pueden tildar directo en el sitio.
