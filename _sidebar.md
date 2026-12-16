@@ -17,6 +17,14 @@
   - [5 · Fichas](/teoria/prototipo-y-motion/fichas.md)
   - [6 · Voz y tono (lectura rápida)](/teoria/voz-y-tono/README.md)
 
+- **Guías oficiales (resúmenes)**
+  - [Laws of UX](/guias/laws-of-ux/README.md)
+  - [Laws of UX · Fichas](/guias/laws-of-ux/fichas.md)
+  - [Material Design 3](/guias/material-design-3/README.md)
+  - [Material Design 3 · Fichas](/guias/material-design-3/fichas.md)
+  - [Apple HIG](/guias/apple-hig/README.md)
+  - [Apple HIG · Fichas](/guias/apple-hig/fichas.md)
+
 - **Herramientas**
   - [Glosario](/glosario.md)
   - [Bibliografía recomendada](/bibliografia.md)
