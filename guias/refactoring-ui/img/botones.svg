@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210" font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><defs></defs><rect width="620" height="210" fill="#ffffff"/><text x="20" y="26" font-size="13" font-weight="700" fill="#3157D5">Las acciones también tienen jerarquía</text><rect x="20" y="46" width="150" height="44" rx="8" fill="#3157D5"/><text x="95" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Primaria</text>
+<rect x="190" y="46" width="150" height="44" rx="8" fill="#fff" stroke="#3157D5" stroke-width="1.5"/><text x="265" y="73" text-anchor="middle" font-size="15" font-weight="600" fill="#3157D5">Secundaria</text>
+<text x="415" y="73" text-anchor="middle" font-size="15" fill="#4b5263" text-decoration="underline">Terciaria</text>
+<text x="20" y="120" font-size="12" fill="#4b5263">Una sola acción principal por pantalla: sólida y con mucho contraste. Las demás, más suaves.</text>
+<rect x="20" y="140" width="150" height="44" rx="8" fill="#fff" stroke="#c9cddb"/><text x="95" y="167" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Eliminar</text>
+<text x="190" y="167" font-size="12" fill="#4b5263">Una acción destructiva que no es la principal se muestra discreta;</text>
+<text x="190" y="184" font-size="12" fill="#4b5263">el rojo fuerte va recién en la confirmación.</text></svg>

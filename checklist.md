@@ -88,6 +88,7 @@ Gratis, 7 días, por mail, sin certificado: [designlab.com/figma-101-course](htt
 - [ ] [Material Design 3](/guias/material-design-3/README.md) (lunes 28/12)
 - [ ] [Apple HIG: layout, tipografía y color](/guias/apple-hig/README.md) (lunes 28/12)
 - [ ] [Laws of UX](/guias/laws-of-ux/README.md) (martes 29/12)
+- [ ] [Refactoring UI](/guias/refactoring-ui/README.md) (antes de armar las 3 pantallas)
 
 ## Fichas de repaso
 
@@ -99,6 +100,7 @@ Gratis, 7 días, por mail, sin certificado: [designlab.com/figma-101-course](htt
 - [ ] [Guía · Laws of UX](/guias/laws-of-ux/fichas.md)
 - [ ] [Guía · Material Design 3](/guias/material-design-3/fichas.md)
 - [ ] [Guía · Apple HIG](/guias/apple-hig/fichas.md)
+- [ ] [Guía · Refactoring UI](/guias/refactoring-ui/fichas.md)
 
 ## Ejercicio final: chat de Ele en el portfolio
 

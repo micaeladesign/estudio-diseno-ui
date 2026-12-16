@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 200" width="620" height="200" font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><defs></defs><rect width="620" height="200" fill="#ffffff"/><text x="20" y="28" font-size="13" font-weight="700" fill="#3157D5">Todo compite</text>
+<rect x="20" y="42" width="290" height="140" rx="10" fill="#fff" stroke="#e3e3ec"/>
+<text x="40" y="78" font-size="16" font-weight="700" fill="#111">Plan Pro</text>
+<text x="40" y="108" font-size="16" font-weight="700" fill="#111">$12 por mes, facturación anual</text>
+<text x="40" y="134" font-size="16" font-weight="700" fill="#111">Incluye 5 asistentes y soporte</text>
+<text x="40" y="160" font-size="16" font-weight="700" fill="#111">Cancelás cuando quieras</text><text x="330" y="28" font-size="13" font-weight="700" fill="#3157D5">Con jerarquía</text>
+<rect x="330" y="42" width="290" height="140" rx="10" fill="#fff" stroke="#e3e3ec"/>
+<text x="350" y="78" font-size="22" font-weight="700" fill="#1f2433">Plan Pro</text>
+<text x="350" y="108" font-size="15" font-weight="400" fill="#4b5263">$12 por mes, facturación anual</text>
+<text x="350" y="134" font-size="13" font-weight="400" fill="#8a90a0">Incluye 5 asistentes y soporte</text>
+<text x="350" y="160" font-size="13" font-weight="400" fill="#8a90a0">Cancelás cuando quieras</text></svg>

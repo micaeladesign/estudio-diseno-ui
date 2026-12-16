@@ -8,7 +8,7 @@ Lecturas para profundizar después de los apuntes. No hace falta leerlas antes d
 
 | Autor | Título | Tema | Link | Para qué te sirve |
 |---|---|---|---|---|
-| Adam Wathan y Steve Schoger | *Refactoring UI* | Color, jerarquía, espaciado | [refactoringui.com](https://www.refactoringui.com/) | Tácticas concretas para que una interfaz se vea profesional sin ser ilustradora. Lo más útil para tu rediseño de Ele. |
+| Adam Wathan y Steve Schoger | *Refactoring UI* | Color, jerarquía, espaciado | [refactoringui.com](https://www.refactoringui.com/) | Tácticas concretas para que una interfaz se vea profesional sin ser ilustradora. Lo más útil para tu rediseño de Ele. [Resumen](/guias/refactoring-ui/README.md) |
 | Jon Yablonski | *Laws of UX* | Leyes de UX | [lawsofux.com](https://lawsofux.com/) | Las leyes (Hick, Fitts, Jakob, etc.) con ejemplos. Sirven para justificar cada decisión en una línea. [Resumen](/guias/laws-of-ux/README.md) |
 | Steve Krug | *Don't Make Me Think* | Usabilidad | [sensible.com](https://sensible.com/dont-make-me-think/) | Clásico corto sobre claridad e intuición. Se lee en una tarde. |
 | W3C | *WCAG 2.2: guía rápida* | Accesibilidad | [w3.org](https://www.w3.org/WAI/WCAG22/quickref/) | La referencia oficial de contraste, objetivos táctiles y estados. |
