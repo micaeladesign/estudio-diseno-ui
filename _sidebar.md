@@ -24,6 +24,8 @@
   - [Material Design 3 · Fichas](/guias/material-design-3/fichas.md)
   - [Apple HIG](/guias/apple-hig/README.md)
   - [Apple HIG · Fichas](/guias/apple-hig/fichas.md)
+  - [Refactoring UI](/guias/refactoring-ui/README.md)
+  - [Refactoring UI · Fichas](/guias/refactoring-ui/fichas.md)
 
 - **Herramientas**
   - [Glosario](/glosario.md)

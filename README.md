@@ -20,7 +20,7 @@ En 50 avisos de diseño y IA que se relevaron en diciembre de 2026, el diseño d
 | [Checklist](/checklist.md) | Casillas para marcar el avance del curso de Figma, las lecturas y el ejercicio |
 | [Ejercicio final](/ejercicio.md) | La consigna: rediseñar la interfaz de chat de Ele aplicando Figma y la teoría |
 | [Teoría](/teoria/color-y-tipografia/README.md) | 6 temas: color y tipografía, UI kit y sistema de diseño, accesibilidad, patrones y leyes de UX, prototipo y motion, voz y tono |
-| [Guías oficiales](/guias/laws-of-ux/README.md) | Resúmenes propios de Laws of UX, Material Design 3 y Apple HIG (layout, tipografía y color), con fichas |
+| [Guías oficiales](/guias/laws-of-ux/README.md) | Resúmenes propios de Laws of UX, Material Design 3, Apple HIG (layout, tipografía y color) y Refactoring UI, con fichas |
 | [Glosario](/glosario.md) | Términos de UI de la A a la Z |
 | [Bibliografía](/bibliografia.md) | Libros y guías recomendadas para profundizar |
 | [Cómo usar este repo](/como-usar.md) | Cómo estudiar y qué dejé afuera del apunte original |
@@ -38,6 +38,7 @@ En 50 avisos de diseño y IA que se relevaron en diciembre de 2026, el diseño d
 | Guía · Laws of UX | ⬜ | ⬜ |
 | Guía · Material Design 3 | ⬜ | ⬜ |
 | Guía · Apple HIG | ⬜ | ⬜ |
+| Guía · Refactoring UI | ⬜ | ⬜ |
 | Curso Figma Design for beginners | ⬜ | — |
 | Ejercicio final en el portfolio | ⬜ | — |
 
