@@ -83,6 +83,12 @@ Gratis, 7 días, por mail, sin certificado: [designlab.com/figma-101-course](htt
 - [ ] [Tema 5 · Prototipo y motion](/teoria/prototipo-y-motion/README.md) (lectura rápida, hasta el 5/1)
 - [ ] [Tema 6 · Voz y tono](/teoria/voz-y-tono/README.md) (opcional)
 
+## Guías oficiales (resúmenes)
+
+- [ ] [Material Design 3](/guias/material-design-3/README.md) (lunes 28/12)
+- [ ] [Apple HIG: layout, tipografía y color](/guias/apple-hig/README.md) (lunes 28/12)
+- [ ] [Laws of UX](/guias/laws-of-ux/README.md) (martes 29/12)
+
 ## Fichas de repaso
 
 - [ ] [Color y tipografía](/teoria/color-y-tipografia/fichas.md)
@@ -90,6 +96,9 @@ Gratis, 7 días, por mail, sin certificado: [designlab.com/figma-101-course](htt
 - [ ] [Accesibilidad](/teoria/accesibilidad/fichas.md)
 - [ ] [Patrones y leyes de UX](/teoria/patrones-y-leyes-de-ux/fichas.md)
 - [ ] [Prototipo y motion](/teoria/prototipo-y-motion/fichas.md)
+- [ ] [Guía · Laws of UX](/guias/laws-of-ux/fichas.md)
+- [ ] [Guía · Material Design 3](/guias/material-design-3/fichas.md)
+- [ ] [Guía · Apple HIG](/guias/apple-hig/fichas.md)
 
 ## Ejercicio final: chat de Ele en el portfolio
 

@@ -30,8 +30,8 @@ Son bloques de 1 hora (1 h 30 el 30/12), dentro de la columna "Creativa" del roa
 | Mar 22/12 | Curso de Figma, parte 2 de 3: secciones 4 y 5, auto layout y componentes (unos 63 min de video) | Figma Design for beginners |
 | Mié 23/12 | Curso de Figma, parte 3 de 3: secciones 6 a 10, incluye prototipado (unos 76 min de video) | Figma Design for beginners |
 | Jue 24 a dom 27/12 | Libre: fiestas y descanso | |
-| Lun 28/12 | Leer color, tipografía y accesibilidad | [Tema 1](/teoria/color-y-tipografia/README.md) y [tema 3](/teoria/accesibilidad/README.md) |
-| Mar 29/12 | Leer UI kit, patrones y leyes de UX. Empezar el wireframe de 3 pantallas de Ele | [Tema 2](/teoria/ui-kit-y-sistema-de-diseno/README.md) y [tema 4](/teoria/patrones-y-leyes-de-ux/README.md) |
+| Lun 28/12 | Leer color, tipografía y accesibilidad | [Tema 1](/teoria/color-y-tipografia/README.md) y [tema 3](/teoria/accesibilidad/README.md). Si sobra tiempo: guías de [Material 3](/guias/material-design-3/README.md) y [Apple HIG](/guias/apple-hig/README.md) |
+| Mar 29/12 | Leer UI kit, patrones y leyes de UX. Empezar el wireframe de 3 pantallas de Ele | [Tema 2](/teoria/ui-kit-y-sistema-de-diseno/README.md) y [tema 4](/teoria/patrones-y-leyes-de-ux/README.md), con la guía de [Laws of UX](/guias/laws-of-ux/README.md) como consulta |
 | Mié 30/12 | Ejercicio de Ele en alta fidelidad y prototipo clickeable | [Ejercicio](/ejercicio.md) |
 | Jue 31/12 a dom 3/1 | Libre: brindis y descanso | |
 | Mar 5/1 | Terminar el ejercicio y sumarlo al portfolio. Lectura rápida de [prototipo y motion](/teoria/prototipo-y-motion/README.md) si hace falta | Ejercicio |
